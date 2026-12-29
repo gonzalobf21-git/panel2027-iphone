@@ -67,4 +67,4 @@ window.empieza=1;(async()=>{
   if(r.migracion)banda('migra',`No se han podido traer los datos de la versión anterior. Siguen intactos: si tienes una copia exportada, impórtala. ${ir}`);
   
   trasRestaurar();await arranca();window.calReady=()=>false;window.calOpen=window.calNuevo=window.calVer=window.calGo=soloVer;if(r.nueva&&!a){if(r.datos)novedades();else api.panel.ajuste('novedades',prefs.version)}   // quien estrena la app no necesita novedades
-  api.panel.lista();setTimeout(preparaCaptura,900)})().catch(e=>api.fallo({m:`${e?.name}: ${e?.message}`,s:e?.stack,grave:true}));
+  api.panel.lista();})().catch(e=>api.fallo({m:`${e?.name}: ${e?.message}`,s:e?.stack,grave:true}));

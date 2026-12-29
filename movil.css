@@ -20,5 +20,10 @@
   #lateral .nav span{display:block!important;position:static!important;width:auto!important;height:auto!important;opacity:1!important;clip-path:none!important;font:500 11px/13px var(--letra)}
   input,select,textarea{font-size:16px!important}
 }
+/* iOS, abierta desde la pantalla de inicio: 100dvh se queda corto (le falta la barra de estado) y queda una franja abajo */
+@media (display-mode:standalone) and (max-width:700px) and (orientation:portrait){
+  html,body{height:100vh}
+  #nube{bottom:auto;top:calc(100vh - env(safe-area-inset-bottom) - 100px)}
+}
 :root{color-scheme:dark!important}
 .cab h1{flex:none}

@@ -1,0 +1,16 @@
+/* Único sitio con colores, tamaños y tiempos. El tema lo decide Windows o el ajuste de la app (nativeTheme). */
+@font-face{font-family:Inter;src:url(fuentes/InterVariable.woff2) format("woff2");font-weight:100 900;font-display:block}
+:root{color-scheme:light dark;
+  --letra-cod:Consolas,"Cascadia Mono",monospace;
+  --letra:Inter,"Segoe UI Variable Text","Segoe UI",sans-serif;
+  --tx:1;--tg:max(1,var(--tx));--f-et:calc(12px*var(--tg))/calc(16px*var(--tg));--f-se:calc(13px*var(--tx))/calc(18px*var(--tx));--f-ba:calc(14px*var(--tx))/calc(20px*var(--tx));--f-ti:calc(16px*var(--tx))/calc(22px*var(--tx));--f-sec:calc(20px*var(--tx))/calc(26px*var(--tx));--f-pan:calc(28px*var(--tx))/calc(34px*var(--tx));--f-ci:calc(40px*var(--tx))/calc(44px*var(--tx));--f-pro:calc(56px*var(--tx))/calc(60px*var(--tx));--f-reloj:clamp(72px,min(22vw,38vh),320px)/1;--f-hora:calc(12px*var(--tg))/calc(14px*var(--tg));
+  --e1:4px;--e2:8px;--e3:12px;--e4:16px;--e5:24px;--e6:32px;--e7:48px;
+  --rx:4px;--r0:6px;--r1:8px;--r2:12px;--r3:16px;--r4:26px;--rp:999px;--t1:120ms;--t2:180ms;--t3:240ms;--curva:cubic-bezier(.2,0,0,1);
+  --fondo:light-dark(#f5f7f9,#091023);--lateral:light-dark(#eef0f4,#060b1b);--sup1:light-dark(#fff,#111a30);--sup2:light-dark(#f1f3f8,#19233d);--sup3:light-dark(#e4e8ef,#232f4c);
+  --borde:light-dark(#121a2b17,#ffffff12);--borde2:light-dark(#121a2b2e,#ffffff24);--control:light-dark(#7a8496,#7c88a0);
+  --t-1:light-dark(#121a2b,#f1f3f9);--t-2:light-dark(#4a5364,#b7becc);--t-3:light-dark(#5d6575,#98a2b5);
+  --oro:light-dark(#e9b44b,#eec060);--oro-h:light-dark(#dfa636,#f6cf78);--oro-t:#0f182b;--oro-tinta:light-dark(#865901,#eec060);--foco:light-dark(#865901,#eec060);
+  --azul:light-dark(#1f66c2,#6ca7f5);--bien:light-dark(#0b7643,#63d18f);--aviso:light-dark(#a35303,#f8a052);--mal:light-dark(#c2272a,#f97772);
+  --c1:light-dark(#257de0,#338ced);--c2:light-dark(#f47230,#e76624);--c3:light-dark(#00b894,#00a888);--c4:light-dark(#f2a600,#d28e05);--c5:light-dark(#ee7fac,#e24d8b);--c6:light-dark(#008a17,#0aac23);--c7:light-dark(#6a4ce2,#9887ef);--c8:light-dark(#ec4647,#eb6263);
+  --noche1:light-dark(#dfe8fa,#1b2c5c);--noche2:light-dark(#fff,#111a30);--agua1:light-dark(#8fc0f5,#6ca7f5);--agua2:light-dark(#257de0,#2f6fc4);
+  --exa-t:light-dark(#fff,#0f182b);--velo:light-dark(#121a2b59,#03060fa6);--sombra:0 12px 32px light-dark(#121a2b2e,#00000080),0 2px 6px light-dark(#121a2b1a,#00000059);--sombra-p:0 4px 10px light-dark(#121a2b2e,#00000066)}

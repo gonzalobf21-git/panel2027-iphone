@@ -16,7 +16,9 @@
   #lateral .bus-l{display:none!important}
   .aj{grid-template-columns:minmax(0,1fr)!important}.aj-n{display:none}
   #s-conexiones,#s-avisos,#s-windows,#s-datos,#s-atajos{display:none!important}
-  .cab{flex-wrap:wrap}
+  /* el hueco de la derecha era para los botones de ventana de Windows; aquí sobra y descolocaba la cabecera */
+  .cab{flex-wrap:wrap;height:auto;min-height:48px;padding-right:var(--e4)!important}
+  .tar>.h{flex-wrap:wrap}
   #lateral .nav span{display:block!important;position:static!important;width:auto!important;height:auto!important;opacity:1!important;clip-path:none!important;font:500 11px/13px var(--letra)}
   input,select,textarea{font-size:16px!important}
 }
